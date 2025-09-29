@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="HeroDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/idle_diablo/scripts/definitions/hero_definition.gd" id="1_4c7nq"]
+
+[resource]
+script = ExtResource("1_4c7nq")
+hero_id = "nephalem"
+display_name = "Nephalem"
+description = "A restless wanderer bound to endless loot runs."
+base_stats = {"dps": 10.0, "toughness": 5.0}
+starting_skills = ["basic_attack", "meteor_strike"]
+starting_area = "cathedral"

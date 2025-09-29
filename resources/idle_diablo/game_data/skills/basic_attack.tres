@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SkillDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/idle_diablo/scripts/definitions/skill_definition.gd" id="1_r6q7d"]
+
+[resource]
+script = ExtResource("1_r6q7d")
+skill_id = "basic_attack"
+display_name = "Basic Attack"
+description = "Automatically swing to generate baseline DPS."
+skill_kind = "auto"
+resource_costs = {}
+base_multiplier = 1.0
+tags = ["generator"]

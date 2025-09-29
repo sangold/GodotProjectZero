@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scenes/idle_diablo/ui/settings_overlay/settings_overlay.gd" id="1_hx0gn"]
+[ext_resource type="PackedScene" path="res://scenes/idle_diablo/controller/settings_controller/settings_controller.tscn" id="2_zb3lm"]
+
+[node name="SettingsOverlay" type="Control"]
+script = ExtResource("1_hx0gn")
+
+[node name="SettingsController" parent="." instance=ExtResource("2_zb3lm")]

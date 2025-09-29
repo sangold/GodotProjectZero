@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/idle_diablo/ui/challenge_board/challenge_board.gd" id="1_hx0gn"]
+
+[node name="ChallengeBoard" type="Control"]
+script = ExtResource("1_hx0gn")

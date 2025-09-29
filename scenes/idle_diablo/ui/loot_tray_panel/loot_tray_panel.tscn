@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scenes/idle_diablo/ui/loot_tray_panel/loot_tray_panel.gd" id="1_hx0gn"]
+[ext_resource type="PackedScene" path="res://scenes/idle_diablo/controller/loot_decision_controller/loot_decision_controller.tscn" id="2_d6m2q"]
+
+[node name="LootTrayPanel" type="Control"]
+script = ExtResource("1_hx0gn")
+
+[node name="LootDecisionController" parent="." instance=ExtResource("2_d6m2q")]

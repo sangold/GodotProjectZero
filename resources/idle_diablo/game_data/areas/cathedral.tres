@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="AreaDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/idle_diablo/scripts/definitions/area_definition.gd" id="1_j9p0t"]
+
+[resource]
+script = ExtResource("1_j9p0t")
+area_id = "cathedral"
+display_name = "Cathedral Ruins"
+description = "An overrun cathedral filled with restless spirits and vaulted loot."
+recommended_power = 5
+enemy_scaling = {"health": 1.2, "damage": 1.1}
+loot_table_id = "default"
+environment_tags = ["gothic", "undead"]
+automation_unlock = "cathedral_auto"

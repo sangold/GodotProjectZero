@@ -33,6 +33,9 @@ config/icon="res://assets/image/icon/project_icon.png"
 buses/default_bus_layout="res://resources/audio_settings/default_audio_bus_layout.tres"
 
 [autoload]
+GameResources="*res://global/autoload/idle_diablo/game_resources.tscn"
+ProfileService="*res://global/autoload/idle_diablo/profile_service.tscn"
+GameBus="*res://global/autoload/idle_diablo/game_bus.tscn"
 
 Resources="*res://global/autoload/resources.gd"
 SaveFile="*res://global/autoload/save_file/save_file.tscn"

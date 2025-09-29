@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/idle_diablo/controller/area_select_controller/area_select_controller.gd" id="1_xk9s5"]
+
+[node name="AreaSelectController" type="Node"]
+script = ExtResource("1_xk9s5")

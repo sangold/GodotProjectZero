@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="FilterProfile" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/idle_diablo/scripts/definitions/filter_profile.gd" id="1_p0f9d"]
+
+[resource]
+script = ExtResource("1_p0f9d")
+profile_id = "fresh_blood"
+display_name = "Fresh Blood"
+description = "Prioritises early legendaries while salvaging trash for crafting mats."
+rules = [{"rarity": "legendary", "action": "show"}, {"rarity": "common", "action": "salvage"}]
+automation_flags = {"auto_salvage_commons": true}

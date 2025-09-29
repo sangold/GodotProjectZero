@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scenes/idle_diablo/ui/area_selection_panel/area_selection_panel.gd" id="1_hx0gn"]
+[ext_resource type="PackedScene" path="res://scenes/idle_diablo/controller/area_select_controller/area_select_controller.tscn" id="2_gv1q9"]
+
+[node name="AreaSelectionPanel" type="Control"]
+script = ExtResource("1_hx0gn")
+
+[node name="AreaSelectController" parent="." instance=ExtResource("2_gv1q9")]

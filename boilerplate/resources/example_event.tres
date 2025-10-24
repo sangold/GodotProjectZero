@@ -1,0 +1,10 @@
+[gd_resource type="GameEvent" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/game_event.gd" id="1_gjpni"]
+
+[resource]
+script = ExtResource("1_gjpni")
+id = "example_event"
+display_name = "Example Event"
+description = "Demonstrates how an event can emit a signal."
+effect_signal = "generator_activated"

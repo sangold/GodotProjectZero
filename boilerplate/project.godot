@@ -1,0 +1,33 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section]
+;   param=value
+;   
+; Sections can be repeated any number of times.
+
+config_version=5
+
+[application]
+config/name="Godot Service-Driven Boilerplate"
+run/main_scene="res://scenes/main.tscn"
+config/icon=""
+
+[autoload]
+SignalBus="*res://autoload/signal_bus.gd"
+Resources="*res://autoload/resources.gd"
+SaveFile="*res://autoload/save_file.gd"
+Locale="*res://autoload/locale.gd"
+Audio="*res://autoload/audio.gd"
+Scene="*res://autoload/scene.gd"
+
+[display]
+window/size/viewport_width=960
+window/size/viewport_height=540
+window/stretch/mode="canvas_items"
+
+[locale]
+translations=PackedStringArray()
+

@@ -1,0 +1,9 @@
+[gd_resource type="TabDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/tab_definition.gd" id="1_ts4us"]
+
+[resource]
+script = ExtResource("1_ts4us")
+id = "core"
+display_name = "Core"
+description = "Primary gameplay tab"

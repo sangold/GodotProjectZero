@@ -1,0 +1,10 @@
+[gd_resource type="WorkerRole" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://resources/worker_role.gd" id="1_nntvi"]
+
+[resource]
+script = ExtResource("1_nntvi")
+id = "starter"
+display_name = "Starter"
+description = "A multipurpose worker role used in the demo."
+allowed_generators = ["example_generator"]
